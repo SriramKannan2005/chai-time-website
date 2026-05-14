@@ -2,7 +2,7 @@
   {
     "id": "item1",
     "nameEn": "Bubblegum Tea",
-    "nameTa": "à®ªà®ªà¯à®³à¯à®•à®®à¯ à®Ÿà¯€",
+    "nameTa": "பபுள்கம் டீ",
     "category": "Milk",
     "costPrice": 11,
     "sellingPrice": 20,
@@ -13,7 +13,7 @@
   {
     "id": "item2",
     "nameEn": "Blueberry Tea",
-    "nameTa": "à®ªà¯à®³à¯‚à®ªà¯†à®°à¯à®°à®¿ à®Ÿà¯€",
+    "nameTa": "புளூபெர்ரி டீ",
     "category": "Milk",
     "costPrice": 11,
     "sellingPrice": 20,
@@ -24,7 +24,7 @@
   {
     "id": "item3",
     "nameEn": "Apple Tea",
-    "nameTa": "à®†à®ªà¯à®ªà®¿à®³à¯ à®Ÿà¯€",
+    "nameTa": "ஆப்பிள் டீ",
     "category": "Milk",
     "costPrice": 11,
     "sellingPrice": 20,
@@ -35,7 +35,7 @@
   {
     "id": "item4",
     "nameEn": "Rose Tea",
-    "nameTa": "à®°à¯‹à®¸à¯ à®Ÿà¯€",
+    "nameTa": "ரோஸ் டீ",
     "category": "Milk",
     "costPrice": 11,
     "sellingPrice": 20,
@@ -46,7 +46,7 @@
   {
     "id": "item5",
     "nameEn": "Mango Tea",
-    "nameTa": "à®®à®¾à®®à¯à®ªà®´ à®Ÿà¯€",
+    "nameTa": "மாம்பழ டீ",
     "category": "Milk",
     "costPrice": 11,
     "sellingPrice": 20,
@@ -57,7 +57,7 @@
   {
     "id": "item6",
     "nameEn": "Strawberry Tea",
-    "nameTa": "à®¸à¯à®Ÿà¯à®°à®¾à®ªà¯†à®°à¯à®°à®¿ à®Ÿà¯€",
+    "nameTa": "ஸ்ட்ராபெர்ரி டீ",
     "category": "Milk",
     "costPrice": 11,
     "sellingPrice": 20,
@@ -68,7 +68,7 @@
   {
     "id": "item7",
     "nameEn": "Desi Dum Tea",
-    "nameTa": "à®¤à¯‡à®šà®¿ à®Ÿà®®à¯ à®Ÿà¯€",
+    "nameTa": "தேசி டம் டீ",
     "category": "Milk",
     "costPrice": 6,
     "sellingPrice": 12,
@@ -79,7 +79,7 @@
   {
     "id": "item8",
     "nameEn": "Ginger Tea",
-    "nameTa": "à®‡à®žà¯à®šà®¿ à®Ÿà¯€",
+    "nameTa": "இஞ்சி டீ",
     "category": "Milk",
     "costPrice": 8,
     "sellingPrice": 15,
@@ -90,7 +90,7 @@
   {
     "id": "item9",
     "nameEn": "Masala Tea",
-    "nameTa": "à®®à®šà®¾à®²à®¾ à®Ÿà¯€",
+    "nameTa": "மசாலா டீ",
     "category": "Milk",
     "costPrice": 8,
     "sellingPrice": 15,
@@ -101,7 +101,7 @@
   {
     "id": "item10",
     "nameEn": "Black Tea",
-    "nameTa": "à®•à®°à¯à®ªà¯à®ªà¯ à®Ÿà¯€",
+    "nameTa": "கருப்பு டீ",
     "category": "Milk",
     "costPrice": 8,
     "sellingPrice": 15,
@@ -112,7 +112,7 @@
   {
     "id": "item11",
     "nameEn": "Lemon Tea",
-    "nameTa": "à®Žà®²à¯à®®à®¿à®šà¯à®šà¯ˆ à®Ÿà¯€",
+    "nameTa": "எலுமிச்சை டீ",
     "category": "Milk",
     "costPrice": 8,
     "sellingPrice": 15,
@@ -123,7 +123,7 @@
   {
     "id": "item12",
     "nameEn": "Orange Lemon Tea",
-    "nameTa": "à®†à®°à®žà¯à®šà¯ à®Žà®²à¯à®®à®¿à®šà¯à®šà¯ˆ à®Ÿà¯€",
+    "nameTa": "ஆரஞ்சு எலுமிச்சை டீ",
     "category": "Milk",
     "costPrice": 8,
     "sellingPrice": 15,
@@ -134,7 +134,7 @@
   {
     "id": "item13",
     "nameEn": "Suleimani Tea",
-    "nameTa": "à®šà¯à®²à¯ˆà®®à®¾à®©à®¿ à®Ÿà¯€",
+    "nameTa": "சுலைமானி டீ",
     "category": "Milk",
     "costPrice": 11,
     "sellingPrice": 20,
@@ -145,7 +145,7 @@
   {
     "id": "item14",
     "nameEn": "Filter Coffee",
-    "nameTa": "à®ªà®¿à®²à¯à®Ÿà®°à¯ à®•à®¾à®ªà®¿",
+    "nameTa": "பில்டர் காபி",
     "category": "Milk",
     "costPrice": 11,
     "sellingPrice": 20,
@@ -156,7 +156,7 @@
   {
     "id": "item15",
     "nameEn": "Black Coffee",
-    "nameTa": "à®•à®°à¯à®ªà¯à®ªà¯ à®•à®¾à®ªà®¿",
+    "nameTa": "கருப்பு காபி",
     "category": "Milk",
     "costPrice": 11,
     "sellingPrice": 20,
@@ -167,7 +167,7 @@
   {
     "id": "item16",
     "nameEn": "Hot Milk",
-    "nameTa": "à®šà¯‚à®Ÿà®¾à®© à®ªà®¾à®²à¯",
+    "nameTa": "சூடான பால்",
     "category": "Milk",
     "costPrice": 8,
     "sellingPrice": 15,
@@ -178,7 +178,7 @@
   {
     "id": "item17",
     "nameEn": "Masala Milk",
-    "nameTa": "à®®à®šà®¾à®²à®¾ à®ªà®¾à®²à¯",
+    "nameTa": "மசாலா பால்",
     "category": "Milk",
     "costPrice": 11,
     "sellingPrice": 20,
@@ -189,7 +189,7 @@
   {
     "id": "item18",
     "nameEn": "Boost",
-    "nameTa": "à®ªà¯‚à®¸à¯à®Ÿà¯",
+    "nameTa": "பூஸ்ட்",
     "category": "Milk",
     "costPrice": 11,
     "sellingPrice": 20,
@@ -200,7 +200,7 @@
   {
     "id": "item19",
     "nameEn": "Horlicks",
-    "nameTa": "à®¹à®¾à®°à¯à®²à®¿à®•à¯à®¸à¯",
+    "nameTa": "ஹார்லிக்ஸ்",
     "category": "Milk",
     "costPrice": 11,
     "sellingPrice": 20,
@@ -211,7 +211,7 @@
   {
     "id": "item20",
     "nameEn": "Badam Milk",
-    "nameTa": "à®ªà®¾à®¤à®¾à®®à¯ à®ªà®¾à®²à¯",
+    "nameTa": "பாதாம் பால்",
     "category": "Milk",
     "costPrice": 11,
     "sellingPrice": 20,
@@ -222,7 +222,7 @@
   {
     "id": "item21",
     "nameEn": "Oreo Milk Shake",
-    "nameTa": "à®“à®°à®¿à®¯à¯‹ à®®à®¿à®²à¯à®•à¯ à®·à¯‡à®•à¯",
+    "nameTa": "ஓரியோ மில்க் ஷேக்",
     "category": "Milk",
     "costPrice": 38,
     "sellingPrice": 70,
@@ -233,7 +233,7 @@
   {
     "id": "item22",
     "nameEn": "Vanilla Milk Shake",
-    "nameTa": "à®µà¯†à®©à®¿à®²à®¾ à®®à®¿à®²à¯à®•à¯ à®·à¯‡à®•à¯",
+    "nameTa": "வெனிலா மில்க் ஷேக்",
     "category": "Milk",
     "costPrice": 38,
     "sellingPrice": 70,
@@ -244,7 +244,7 @@
   {
     "id": "item23",
     "nameEn": "KitKat Milk Shake",
-    "nameTa": "à®•à®¿à®Ÿà¯à®•à¯‡à®Ÿà¯ à®®à®¿à®²à¯à®•à¯ à®·à¯‡à®•à¯",
+    "nameTa": "கிட்கேட் மில்க் ஷேக்",
     "category": "Milk",
     "costPrice": 38,
     "sellingPrice": 70,
@@ -255,7 +255,7 @@
   {
     "id": "item24",
     "nameEn": "Chocolate Milk Shake",
-    "nameTa": "à®šà®¾à®•à¯à®²à¯‡à®Ÿà¯ à®®à®¿à®²à¯à®•à¯ à®·à¯‡à®•à¯",
+    "nameTa": "சாக்லேட் மில்க் ஷேக்",
     "category": "Milk",
     "costPrice": 38,
     "sellingPrice": 70,
@@ -266,7 +266,7 @@
   {
     "id": "item25",
     "nameEn": "Spanish Delight Milk Shake",
-    "nameTa": "à®¸à¯à®ªà®¾à®©à®¿à®·à¯ à®Ÿà®¿à®²à¯ˆà®Ÿà¯ à®®à®¿à®²à¯à®•à¯ à®·à¯‡à®•à¯",
+    "nameTa": "ஸ்பானிஷ் டிலைட் மில்க் ஷேக்",
     "category": "Milk",
     "costPrice": 49,
     "sellingPrice": 90,
@@ -277,7 +277,7 @@
   {
     "id": "item26",
     "nameEn": "Alphonso Mango Milk Shake",
-    "nameTa": "à®…à®²à¯à®ªà¯‹à®©à¯à®šà¯‹ à®®à®¾à®®à¯à®ªà®´ à®®à®¿à®²à¯à®•à¯ à®·à¯‡à®•à¯",
+    "nameTa": "அல்போன்சோ மாம்பழ மில்க் ஷேக்",
     "category": "Milk",
     "costPrice": 49,
     "sellingPrice": 90,
@@ -288,7 +288,7 @@
   {
     "id": "item27",
     "nameEn": "Kulfi Milk Shake",
-    "nameTa": "à®•à¯à®²à¯à®ªà®¿ à®®à®¿à®²à¯à®•à¯ à®·à¯‡à®•à¯",
+    "nameTa": "குல்பி மில்க் ஷேக்",
     "category": "Milk",
     "costPrice": 44,
     "sellingPrice": 80,
@@ -299,7 +299,7 @@
   {
     "id": "item28",
     "nameEn": "Tender Coconut Milk Shake",
-    "nameTa": "à®‡à®³à®¨à¯€à®°à¯ à®®à®¿à®²à¯à®•à¯ à®·à¯‡à®•à¯",
+    "nameTa": "இளநீர் மில்க் ஷேக்",
     "category": "Milk",
     "costPrice": 55,
     "sellingPrice": 100,
@@ -310,7 +310,7 @@
   {
     "id": "item29",
     "nameEn": "Rose Milk Shake",
-    "nameTa": "à®°à¯‹à®¸à¯ à®®à®¿à®²à¯à®•à¯",
+    "nameTa": "ரோஸ் மில்க்",
     "category": "Milk",
     "costPrice": 27,
     "sellingPrice": 50,
@@ -321,7 +321,7 @@
   {
     "id": "item30",
     "nameEn": "Badam Milk Shake",
-    "nameTa": "à®ªà®¾à®¤à®¾à®®à¯ à®®à®¿à®²à¯à®•à¯",
+    "nameTa": "பாதாம் மில்க்",
     "category": "Milk",
     "costPrice": 27,
     "sellingPrice": 50,
@@ -332,7 +332,7 @@
   {
     "id": "item31",
     "nameEn": "Vanilla Ice Cream (Small)",
-    "nameTa": "à®µà¯†à®©à®¿à®²à®¾ à®à®¸à¯à®•à®¿à®°à¯€à®®à¯ (à®šà®¿à®±à®¿à®¯)",
+    "nameTa": "வெனிலா ஐஸ்கிரீம் (சிறிய)",
     "category": "Desserts",
     "costPrice": 16,
     "sellingPrice": 30,
@@ -343,7 +343,7 @@
   {
     "id": "item32",
     "nameEn": "Vanilla Ice Cream (Large)",
-    "nameTa": "à®µà¯†à®©à®¿à®²à®¾ à®à®¸à¯à®•à®¿à®°à¯€à®®à¯ (à®ªà¯†à®°à®¿à®¯)",
+    "nameTa": "வெனிலா ஐஸ்கிரீம் (பெரிய)",
     "category": "Desserts",
     "costPrice": 27,
     "sellingPrice": 50,
@@ -354,7 +354,7 @@
   {
     "id": "item33",
     "nameEn": "Chocolate Ice Cream (Small)",
-    "nameTa": "à®šà®¾à®•à¯à®²à¯‡à®Ÿà¯ à®à®¸à¯à®•à®¿à®°à¯€à®®à¯ (à®šà®¿à®±à®¿à®¯)",
+    "nameTa": "சாக்லேட் ஐஸ்கிரீம் (சிறிய)",
     "category": "Desserts",
     "costPrice": 22,
     "sellingPrice": 40,
@@ -365,7 +365,7 @@
   {
     "id": "item34",
     "nameEn": "Chocolate Ice Cream (Large)",
-    "nameTa": "à®šà®¾à®•à¯à®²à¯‡à®Ÿà¯ à®à®¸à¯à®•à®¿à®°à¯€à®®à¯ (à®ªà¯†à®°à®¿à®¯)",
+    "nameTa": "சாக்லேட் ஐஸ்கிரீம் (பெரிய)",
     "category": "Desserts",
     "costPrice": 33,
     "sellingPrice": 60,
@@ -376,7 +376,7 @@
   {
     "id": "item35",
     "nameEn": "Red Velvet Ice Cream (Small)",
-    "nameTa": "à®°à¯†à®Ÿà¯ à®µà¯†à®²à¯à®µà¯†à®Ÿà¯ à®à®¸à¯à®•à®¿à®°à¯€à®®à¯ (à®šà®¿à®±à®¿à®¯)",
+    "nameTa": "ரெட் வெல்வெட் ஐஸ்கிரீம் (சிறிய)",
     "category": "Desserts",
     "costPrice": 22,
     "sellingPrice": 40,
@@ -387,7 +387,7 @@
   {
     "id": "item36",
     "nameEn": "Red Velvet Ice Cream (Large)",
-    "nameTa": "à®°à¯†à®Ÿà¯ à®µà¯†à®²à¯à®µà¯†à®Ÿà¯ à®à®¸à¯à®•à®¿à®°à¯€à®®à¯ (à®ªà¯†à®°à®¿à®¯)",
+    "nameTa": "ரெட் வெல்வெட் ஐஸ்கிரீம் (பெரிய)",
     "category": "Desserts",
     "costPrice": 33,
     "sellingPrice": 60,
@@ -398,7 +398,7 @@
   {
     "id": "item37",
     "nameEn": "Tender Coconut Ice Cream (Small)",
-    "nameTa": "à®‡à®³à®¨à¯€à®°à¯ à®à®¸à¯à®•à®¿à®°à¯€à®®à¯ (à®šà®¿à®±à®¿à®¯)",
+    "nameTa": "இளநீர் ஐஸ்கிரீம் (சிறிய)",
     "category": "Desserts",
     "costPrice": 27,
     "sellingPrice": 50,
@@ -409,7 +409,7 @@
   {
     "id": "item38",
     "nameEn": "Tender Coconut Ice Cream (Large)",
-    "nameTa": "à®‡à®³à®¨à¯€à®°à¯ à®à®¸à¯à®•à®¿à®°à¯€à®®à¯ (à®ªà¯†à®°à®¿à®¯)",
+    "nameTa": "இளநீர் ஐஸ்கிரீம் (பெரிய)",
     "category": "Desserts",
     "costPrice": 38,
     "sellingPrice": 70,
@@ -420,7 +420,7 @@
   {
     "id": "item39",
     "nameEn": "Spanish Delight Ice Cream (Small)",
-    "nameTa": "à®¸à¯à®ªà®¾à®©à®¿à®·à¯ à®Ÿà®¿à®²à¯ˆà®Ÿà¯ à®à®¸à¯à®•à®¿à®°à¯€à®®à¯ (à®šà®¿à®±à®¿à®¯)",
+    "nameTa": "ஸ்பானிஷ் டிலைட் ஐஸ்கிரீம் (சிறிய)",
     "category": "Desserts",
     "costPrice": 27,
     "sellingPrice": 50,
@@ -431,7 +431,7 @@
   {
     "id": "item40",
     "nameEn": "Spanish Delight Ice Cream (Large)",
-    "nameTa": "à®¸à¯à®ªà®¾à®©à®¿à®·à¯ à®Ÿà®¿à®²à¯ˆà®Ÿà¯ à®à®¸à¯à®•à®¿à®°à¯€à®®à¯ (à®ªà¯†à®°à®¿à®¯)",
+    "nameTa": "ஸ்பானிஷ் டிலைட் ஐஸ்கிரீம் (பெரிய)",
     "category": "Desserts",
     "costPrice": 38,
     "sellingPrice": 70,
@@ -442,7 +442,7 @@
   {
     "id": "item41",
     "nameEn": "Kulfi Ice Cream (Small)",
-    "nameTa": "à®•à¯à®²à¯à®ªà®¿ à®à®¸à¯à®•à®¿à®°à¯€à®®à¯ (à®šà®¿à®±à®¿à®¯)",
+    "nameTa": "குல்பி ஐஸ்கிரீம் (சிறிய)",
     "category": "Desserts",
     "costPrice": 27,
     "sellingPrice": 50,
@@ -453,7 +453,7 @@
   {
     "id": "item42",
     "nameEn": "Kulfi Ice Cream (Large)",
-    "nameTa": "à®•à¯à®²à¯à®ªà®¿ à®à®¸à¯à®•à®¿à®°à¯€à®®à¯ (à®ªà¯†à®°à®¿à®¯)",
+    "nameTa": "குல்பி ஐஸ்கிரீம் (பெரிய)",
     "category": "Desserts",
     "costPrice": 38,
     "sellingPrice": 70,
@@ -464,7 +464,7 @@
   {
     "id": "item43",
     "nameEn": "Alphonso Mango Ice Cream (Small)",
-    "nameTa": "à®…à®²à¯à®ªà¯‹à®©à¯à®šà¯‹ à®®à®¾à®®à¯à®ªà®´ à®à®¸à¯à®•à®¿à®°à¯€à®®à¯ (à®šà®¿à®±à®¿à®¯)",
+    "nameTa": "அல்போன்சோ மாம்பழ ஐஸ்கிரீம் (சிறிய)",
     "category": "Desserts",
     "costPrice": 27,
     "sellingPrice": 50,
@@ -475,7 +475,7 @@
   {
     "id": "item44",
     "nameEn": "Alphonso Mango Ice Cream (Large)",
-    "nameTa": "à®…à®²à¯à®ªà¯‹à®©à¯à®šà¯‹ à®®à®¾à®®à¯à®ªà®´ à®à®¸à¯à®•à®¿à®°à¯€à®®à¯ (à®ªà¯†à®°à®¿à®¯)",
+    "nameTa": "அல்போன்சோ மாம்பழ ஐஸ்கிரீம் (பெரிய)",
     "category": "Desserts",
     "costPrice": 38,
     "sellingPrice": 70,
@@ -486,7 +486,7 @@
   {
     "id": "item45",
     "nameEn": "Black Forest Cake",
-    "nameTa": "à®ªà®¿à®³à®¾à®•à¯ à®ªà®¾à®°à®¸à¯à®Ÿà¯ à®•à¯‡à®•à¯",
+    "nameTa": "பிளாக் பாரஸ்ட் கேக்",
     "category": "Desserts",
     "costPrice": 27,
     "sellingPrice": 50,
@@ -497,7 +497,7 @@
   {
     "id": "item46",
     "nameEn": "White Forest Cake",
-    "nameTa": "à®µà¯ˆà®Ÿà¯ à®ªà®¾à®°à®¸à¯à®Ÿà¯ à®•à¯‡à®•à¯",
+    "nameTa": "வைட் பாரஸ்ட் கேக்",
     "category": "Desserts",
     "costPrice": 27,
     "sellingPrice": 50,
@@ -508,7 +508,7 @@
   {
     "id": "item47",
     "nameEn": "Brownie",
-    "nameTa": "à®ªà®¿à®°à®µà¯à®©à®¿",
+    "nameTa": "பிரவுனி",
     "category": "Desserts",
     "costPrice": 22,
     "sellingPrice": 40,
@@ -519,7 +519,7 @@
   {
     "id": "item48",
     "nameEn": "Brownie with Ice Cream",
-    "nameTa": "à®ªà®¿à®°à®µà¯à®©à®¿ à®à®¸à¯à®•à®¿à®°à¯€à®®à¯ à®‰à®Ÿà®©à¯",
+    "nameTa": "பிரவுனி ஐஸ்கிரீம் உடன்",
     "category": "Desserts",
     "costPrice": 44,
     "sellingPrice": 80,
@@ -530,7 +530,7 @@
   {
     "id": "item49",
     "nameEn": "Sizzling Brownie",
-    "nameTa": "à®šà®¿à®¸à¯à®²à®¿à®™à¯ à®ªà®¿à®°à®µà¯à®©à®¿",
+    "nameTa": "சிஸ்லிங் பிரவுனி",
     "category": "Desserts",
     "costPrice": 82,
     "sellingPrice": 150,
@@ -541,7 +541,7 @@
   {
     "id": "item50",
     "nameEn": "Veg Regular Burger",
-    "nameTa": "à®µà¯†à®œà¯ à®°à¯†à®•à¯à®²à®°à¯ à®ªà®°à¯à®•à®°à¯",
+    "nameTa": "வெஜ் ரெகுலர் பர்கர்",
     "category": "Burgers",
     "costPrice": 44,
     "sellingPrice": 80,
@@ -552,7 +552,7 @@
   {
     "id": "item51",
     "nameEn": "Double Cheese Veg Burger",
-    "nameTa": "à®Ÿà®ªà¯à®³à¯ à®šà¯€à®¸à¯ à®µà¯†à®œà¯ à®ªà®°à¯à®•à®°à¯",
+    "nameTa": "டபுள் சீஸ் வெஜ் பர்கர்",
     "category": "Burgers",
     "costPrice": 49,
     "sellingPrice": 90,
@@ -563,7 +563,7 @@
   {
     "id": "item52",
     "nameEn": "Double Patty Veg Burger",
-    "nameTa": "à®Ÿà®ªà¯à®³à¯ à®ªà®¾à®Ÿà¯à®Ÿà®¿ à®µà¯†à®œà¯ à®ªà®°à¯à®•à®°à¯",
+    "nameTa": "டபுள் பாட்டி வெஜ் பர்கர்",
     "category": "Burgers",
     "costPrice": 55,
     "sellingPrice": 100,
@@ -574,7 +574,7 @@
   {
     "id": "item53",
     "nameEn": "Paneer Regular Burger",
-    "nameTa": "à®ªà®©à¯€à®°à¯ à®°à¯†à®•à¯à®²à®°à¯ à®ªà®°à¯à®•à®°à¯",
+    "nameTa": "பனீர் ரெகுலர் பர்கர்",
     "category": "Burgers",
     "costPrice": 49,
     "sellingPrice": 90,
@@ -585,7 +585,7 @@
   {
     "id": "item54",
     "nameEn": "Double Cheese Paneer Burger",
-    "nameTa": "à®Ÿà®ªà¯à®³à¯ à®šà¯€à®¸à¯ à®ªà®©à¯€à®°à¯ à®ªà®°à¯à®•à®°à¯",
+    "nameTa": "டபுள் சீஸ் பனீர் பர்கர்",
     "category": "Burgers",
     "costPrice": 55,
     "sellingPrice": 100,
@@ -596,7 +596,7 @@
   {
     "id": "item55",
     "nameEn": "Double Patty Paneer Burger",
-    "nameTa": "à®Ÿà®ªà¯à®³à¯ à®ªà®¾à®Ÿà¯à®Ÿà®¿ à®ªà®©à¯€à®°à¯ à®ªà®°à¯à®•à®°à¯",
+    "nameTa": "டபுள் பாட்டி பனீர் பர்கர்",
     "category": "Burgers",
     "costPrice": 66,
     "sellingPrice": 120,
@@ -607,7 +607,7 @@
   {
     "id": "item56",
     "nameEn": "Chicken Regular Burger",
-    "nameTa": "à®šà®¿à®•à¯à®•à®©à¯ à®°à¯†à®•à¯à®²à®°à¯ à®ªà®°à¯à®•à®°à¯",
+    "nameTa": "சிக்கன் ரெகுலர் பர்கர்",
     "category": "Burgers",
     "costPrice": 55,
     "sellingPrice": 100,
@@ -618,7 +618,7 @@
   {
     "id": "item57",
     "nameEn": "Double Cheese Chicken Burger",
-    "nameTa": "à®Ÿà®ªà¯à®³à¯ à®šà¯€à®¸à¯ à®šà®¿à®•à¯à®•à®©à¯ à®ªà®°à¯à®•à®°à¯",
+    "nameTa": "டபுள் சீஸ் சிக்கன் பர்கர்",
     "category": "Burgers",
     "costPrice": 77,
     "sellingPrice": 140,
@@ -629,7 +629,7 @@
   {
     "id": "item58",
     "nameEn": "Double Patty Chicken Burger",
-    "nameTa": "à®Ÿà®ªà¯à®³à¯ à®ªà®¾à®Ÿà¯à®Ÿà®¿ à®šà®¿à®•à¯à®•à®©à¯ à®ªà®°à¯à®•à®°à¯",
+    "nameTa": "டபுள் பாட்டி சிக்கன் பர்கர்",
     "category": "Burgers",
     "costPrice": 71,
     "sellingPrice": 130,
@@ -640,7 +640,7 @@
   {
     "id": "item59",
     "nameEn": "Veg Pizza",
-    "nameTa": "à®µà¯†à®œà¯ à®ªà¯€à®Ÿà¯à®šà®¾",
+    "nameTa": "வெஜ் பீட்சா",
     "category": "Pizza",
     "costPrice": 77,
     "sellingPrice": 140,
@@ -651,7 +651,7 @@
   {
     "id": "item60",
     "nameEn": "Paneer Pizza",
-    "nameTa": "à®ªà®©à¯€à®°à¯ à®ªà¯€à®Ÿà¯à®šà®¾",
+    "nameTa": "பனீர் பீட்சா",
     "category": "Pizza",
     "costPrice": 88,
     "sellingPrice": 160,
@@ -662,7 +662,7 @@
   {
     "id": "item61",
     "nameEn": "Cheese Pizza",
-    "nameTa": "à®šà¯€à®¸à¯ à®ªà¯€à®Ÿà¯à®šà®¾",
+    "nameTa": "சீஸ் பீட்சா",
     "category": "Pizza",
     "costPrice": 77,
     "sellingPrice": 140,
@@ -673,7 +673,7 @@
   {
     "id": "item62",
     "nameEn": "Mushroom Pizza",
-    "nameTa": "à®•à®¾à®³à®¾à®©à¯ à®ªà¯€à®Ÿà¯à®šà®¾",
+    "nameTa": "காளான் பீட்சா",
     "category": "Pizza",
     "costPrice": 77,
     "sellingPrice": 140,
@@ -684,7 +684,7 @@
   {
     "id": "item63",
     "nameEn": "Egg Pizza",
-    "nameTa": "à®®à¯à®Ÿà¯à®Ÿà¯ˆ à®ªà¯€à®Ÿà¯à®šà®¾",
+    "nameTa": "முட்டை பீட்சா",
     "category": "Pizza",
     "costPrice": 49,
     "sellingPrice": 90,
@@ -695,7 +695,7 @@
   {
     "id": "item64",
     "nameEn": "Chicken Pizza",
-    "nameTa": "à®šà®¿à®•à¯à®•à®©à¯ à®ªà¯€à®Ÿà¯à®šà®¾",
+    "nameTa": "சிக்கன் பீட்சா",
     "category": "Pizza",
     "costPrice": 66,
     "sellingPrice": 120,
@@ -706,7 +706,7 @@
   {
     "id": "item65",
     "nameEn": "Plain Maggi",
-    "nameTa": "à®ªà¯à®³à¯ˆà®©à¯ à®®à¯‡à®•à®¿",
+    "nameTa": "ப்ளைன் மேகி",
     "category": "Maggi",
     "costPrice": 22,
     "sellingPrice": 40,
@@ -717,7 +717,7 @@
   {
     "id": "item66",
     "nameEn": "Vegetable Maggi",
-    "nameTa": "à®µà¯†à®œà®¿à®Ÿà®ªà®¿à®³à¯ à®®à¯‡à®•à®¿",
+    "nameTa": "வெஜிடபிள் மேகி",
     "category": "Maggi",
     "costPrice": 27,
     "sellingPrice": 50,
@@ -728,7 +728,7 @@
   {
     "id": "item67",
     "nameEn": "Egg Maggi",
-    "nameTa": "à®®à¯à®Ÿà¯à®Ÿà¯ˆ à®®à¯‡à®•à®¿",
+    "nameTa": "முட்டை மேகி",
     "category": "Maggi",
     "costPrice": 33,
     "sellingPrice": 60,
@@ -739,7 +739,7 @@
   {
     "id": "item68",
     "nameEn": "Cheese Maggi",
-    "nameTa": "à®šà¯€à®¸à¯ à®®à¯‡à®•à®¿",
+    "nameTa": "சீஸ் மேகி",
     "category": "Maggi",
     "costPrice": 38,
     "sellingPrice": 70,
@@ -750,7 +750,7 @@
   {
     "id": "item69",
     "nameEn": "Chicken Maggi",
-    "nameTa": "à®šà®¿à®•à¯à®•à®©à¯ à®®à¯‡à®•à®¿",
+    "nameTa": "சிக்கன் மேகி",
     "category": "Maggi",
     "costPrice": 38,
     "sellingPrice": 70,
@@ -761,7 +761,7 @@
   {
     "id": "item70",
     "nameEn": "Paneer Maggi",
-    "nameTa": "à®ªà®©à¯€à®°à¯ à®®à¯‡à®•à®¿",
+    "nameTa": "பனீர் மேகி",
     "category": "Maggi",
     "costPrice": 33,
     "sellingPrice": 60,
@@ -772,7 +772,7 @@
   {
     "id": "item71",
     "nameEn": "Peri Peri Maggi",
-    "nameTa": "à®ªà¯†à®°à®¿ à®ªà¯†à®°à®¿ à®®à¯‡à®•à®¿",
+    "nameTa": "பெரி பெரி மேகி",
     "category": "Maggi",
     "costPrice": 33,
     "sellingPrice": 60,
@@ -783,7 +783,7 @@
   {
     "id": "item72",
     "nameEn": "Schezwan Maggi",
-    "nameTa": "à®·à¯†à®¸à¯à®µà®¾à®©à¯ à®®à¯‡à®•à®¿",
+    "nameTa": "ஷெஸ்வான் மேகி",
     "category": "Maggi",
     "costPrice": 55,
     "sellingPrice": 100,
@@ -794,7 +794,7 @@
   {
     "id": "item73",
     "nameEn": "Maggi Omelette",
-    "nameTa": "à®®à¯‡à®•à®¿ à®†à®®à¯à®²à¯†à®Ÿà¯",
+    "nameTa": "மேகி ஆம்லெட்",
     "category": "Maggi",
     "costPrice": 55,
     "sellingPrice": 100,
@@ -805,7 +805,7 @@
   {
     "id": "item74",
     "nameEn": "Tandoori Cheese Maggi",
-    "nameTa": "à®¤à®¨à¯à®¤à¯‚à®°à®¿ à®šà¯€à®¸à¯ à®®à¯‡à®•à®¿",
+    "nameTa": "தந்தூரி சீஸ் மேகி",
     "category": "Maggi",
     "costPrice": 38,
     "sellingPrice": 70,
@@ -816,7 +816,7 @@
   {
     "id": "item75",
     "nameEn": "Veg Sandwich",
-    "nameTa": "à®µà¯†à®œà¯ à®šà®¾à®£à¯à®Ÿà¯à®µà®¿à®šà¯",
+    "nameTa": "வெஜ் சாண்ட்விச்",
     "category": "Sandwich",
     "costPrice": 33,
     "sellingPrice": 60,
@@ -827,7 +827,7 @@
   {
     "id": "item76",
     "nameEn": "Veg Cheese Sandwich",
-    "nameTa": "à®µà¯†à®œà¯ à®šà¯€à®¸à¯ à®šà®¾à®£à¯à®Ÿà¯à®µà®¿à®šà¯",
+    "nameTa": "வெஜ் சீஸ் சாண்ட்விச்",
     "category": "Sandwich",
     "costPrice": 38,
     "sellingPrice": 70,
@@ -838,7 +838,7 @@
   {
     "id": "item77",
     "nameEn": "Veg Double Cheese Sandwich",
-    "nameTa": "à®µà¯†à®œà¯ à®Ÿà®ªà¯à®³à¯ à®šà¯€à®¸à¯ à®šà®¾à®£à¯à®Ÿà¯à®µà®¿à®šà¯",
+    "nameTa": "வெஜ் டபுள் சீஸ் சாண்ட்விச்",
     "category": "Sandwich",
     "costPrice": 44,
     "sellingPrice": 80,
@@ -849,7 +849,7 @@
   {
     "id": "item78",
     "nameEn": "Chicken Sandwich",
-    "nameTa": "à®šà®¿à®•à¯à®•à®©à¯ à®šà®¾à®£à¯à®Ÿà¯à®µà®¿à®šà¯",
+    "nameTa": "சிக்கன் சாண்ட்விச்",
     "category": "Sandwich",
     "costPrice": 44,
     "sellingPrice": 80,
@@ -860,7 +860,7 @@
   {
     "id": "item79",
     "nameEn": "Chicken Cheese Sandwich",
-    "nameTa": "à®šà®¿à®•à¯à®•à®©à¯ à®šà¯€à®¸à¯ à®šà®¾à®£à¯à®Ÿà¯à®µà®¿à®šà¯",
+    "nameTa": "சிக்கன் சீஸ் சாண்ட்விச்",
     "category": "Sandwich",
     "costPrice": 49,
     "sellingPrice": 90,
@@ -871,7 +871,7 @@
   {
     "id": "item80",
     "nameEn": "Chicken Double Cheese Sandwich",
-    "nameTa": "à®šà®¿à®•à¯à®•à®©à¯ à®Ÿà®ªà¯à®³à¯ à®šà¯€à®¸à¯ à®šà®¾à®£à¯à®Ÿà¯à®µà®¿à®šà¯",
+    "nameTa": "சிக்கன் டபுள் சீஸ் சாண்ட்விச்",
     "category": "Sandwich",
     "costPrice": 55,
     "sellingPrice": 100,
@@ -882,7 +882,7 @@
   {
     "id": "item81",
     "nameEn": "Paneer Sandwich",
-    "nameTa": "à®ªà®©à¯€à®°à¯ à®šà®¾à®£à¯à®Ÿà¯à®µà®¿à®šà¯",
+    "nameTa": "பனீர் சாண்ட்விச்",
     "category": "Sandwich",
     "costPrice": 38,
     "sellingPrice": 70,
@@ -893,7 +893,7 @@
   {
     "id": "item82",
     "nameEn": "Paneer Cheese Sandwich",
-    "nameTa": "à®ªà®©à¯€à®°à¯ à®šà¯€à®¸à¯ à®šà®¾à®£à¯à®Ÿà¯à®µà®¿à®šà¯",
+    "nameTa": "பனீர் சீஸ் சாண்ட்விச்",
     "category": "Sandwich",
     "costPrice": 44,
     "sellingPrice": 80,
@@ -904,7 +904,7 @@
   {
     "id": "item83",
     "nameEn": "Paneer Double Cheese Sandwich",
-    "nameTa": "à®ªà®©à¯€à®°à¯ à®Ÿà®ªà¯à®³à¯ à®šà¯€à®¸à¯ à®šà®¾à®£à¯à®Ÿà¯à®µà®¿à®šà¯",
+    "nameTa": "பனீர் டபுள் சீஸ் சாண்ட்விச்",
     "category": "Sandwich",
     "costPrice": 49,
     "sellingPrice": 90,
@@ -915,7 +915,7 @@
   {
     "id": "item84",
     "nameEn": "Tandoori Sandwich",
-    "nameTa": "à®¤à®¨à¯à®¤à¯‚à®°à®¿ à®šà®¾à®£à¯à®Ÿà¯à®µà®¿à®šà¯",
+    "nameTa": "தந்தூரி சாண்ட்விச்",
     "category": "Sandwich",
     "costPrice": 38,
     "sellingPrice": 70,
@@ -926,7 +926,7 @@
   {
     "id": "item85",
     "nameEn": "Tandoori Cheese Sandwich",
-    "nameTa": "à®¤à®¨à¯à®¤à¯‚à®°à®¿ à®šà¯€à®¸à¯ à®šà®¾à®£à¯à®Ÿà¯à®µà®¿à®šà¯",
+    "nameTa": "தந்தூரி சீஸ் சாண்ட்விச்",
     "category": "Sandwich",
     "costPrice": 44,
     "sellingPrice": 80,
@@ -937,7 +937,7 @@
   {
     "id": "item86",
     "nameEn": "Tandoori Double Cheese Sandwich",
-    "nameTa": "à®¤à®¨à¯à®¤à¯‚à®°à®¿ à®Ÿà®ªà¯à®³à¯ à®šà¯€à®¸à¯ à®šà®¾à®£à¯à®Ÿà¯à®µà®¿à®šà¯",
+    "nameTa": "தந்தூரி டபுள் சீஸ் சாண்ட்விச்",
     "category": "Sandwich",
     "costPrice": 49,
     "sellingPrice": 90,
@@ -948,7 +948,7 @@
   {
     "id": "item87",
     "nameEn": "Veg Rice",
-    "nameTa": "à®µà¯†à®œà¯ à®°à¯ˆà®¸à¯",
+    "nameTa": "வெஜ் ரைஸ்",
     "category": "Rice",
     "costPrice": 49,
     "sellingPrice": 90,
@@ -959,7 +959,7 @@
   {
     "id": "item88",
     "nameEn": "Egg Rice",
-    "nameTa": "à®®à¯à®Ÿà¯à®Ÿà¯ˆ à®°à¯ˆà®¸à¯",
+    "nameTa": "முட்டை ரைஸ்",
     "category": "Rice",
     "costPrice": 55,
     "sellingPrice": 100,
@@ -970,7 +970,7 @@
   {
     "id": "item89",
     "nameEn": "Paneer Rice",
-    "nameTa": "à®ªà®©à¯€à®°à¯ à®°à¯ˆà®¸à¯",
+    "nameTa": "பனீர் ரைஸ்",
     "category": "Rice",
     "costPrice": 66,
     "sellingPrice": 120,
@@ -981,7 +981,7 @@
   {
     "id": "item90",
     "nameEn": "Chicken Rice",
-    "nameTa": "à®šà®¿à®•à¯à®•à®©à¯ à®°à¯ˆà®¸à¯",
+    "nameTa": "சிக்கன் ரைஸ்",
     "category": "Rice",
     "costPrice": 66,
     "sellingPrice": 120,
@@ -992,7 +992,7 @@
   {
     "id": "item91",
     "nameEn": "Kalan Rice",
-    "nameTa": "à®•à®²à®¾à®©à¯ à®°à¯ˆà®¸à¯",
+    "nameTa": "கலான் ரைஸ்",
     "category": "Rice",
     "costPrice": 55,
     "sellingPrice": 100,
@@ -1003,7 +1003,7 @@
   {
     "id": "item92",
     "nameEn": "Gobi Rice",
-    "nameTa": "à®•à¯‹à®ªà®¿ à®°à¯ˆà®¸à¯",
+    "nameTa": "கோபி ரைஸ்",
     "category": "Rice",
     "costPrice": 66,
     "sellingPrice": 120,
@@ -1014,7 +1014,7 @@
   {
     "id": "item93",
     "nameEn": "Pani Poori",
-    "nameTa": "à®ªà®¾à®©à®¿ à®ªà¯‚à®°à®¿",
+    "nameTa": "பானி பூரி",
     "category": "Chats",
     "costPrice": 16,
     "sellingPrice": 30,
@@ -1025,7 +1025,7 @@
   {
     "id": "item94",
     "nameEn": "Masala Poori",
-    "nameTa": "à®®à®šà®¾à®²à®¾ à®ªà¯‚à®°à®¿",
+    "nameTa": "மசாலா பூரி",
     "category": "Chats",
     "costPrice": 22,
     "sellingPrice": 40,
@@ -1036,7 +1036,7 @@
   {
     "id": "item95",
     "nameEn": "Bhel Poori",
-    "nameTa": "à®ªà¯†à®²à¯ à®ªà¯‚à®°à®¿",
+    "nameTa": "பெல் பூரி",
     "category": "Chats",
     "costPrice": 22,
     "sellingPrice": 40,
@@ -1047,7 +1047,7 @@
   {
     "id": "item96",
     "nameEn": "Channa Masala",
-    "nameTa": "à®šà®©à¯à®©à®¾ à®®à®šà®¾à®²à®¾",
+    "nameTa": "சன்னா மசாலா",
     "category": "Chats",
     "costPrice": 27,
     "sellingPrice": 50,
@@ -1058,7 +1058,7 @@
   {
     "id": "item97",
     "nameEn": "Samosa",
-    "nameTa": "à®šà®®à¯‹à®šà®¾",
+    "nameTa": "சமோசா",
     "category": "Chats",
     "costPrice": 11,
     "sellingPrice": 20,
@@ -1069,7 +1069,7 @@
   {
     "id": "item98",
     "nameEn": "Pav Bajji",
-    "nameTa": "à®ªà®¾à®µà¯ à®ªà®œà¯à®œà®¿",
+    "nameTa": "பாவ் பஜ்ஜி",
     "category": "Chats",
     "costPrice": 33,
     "sellingPrice": 60,
@@ -1080,7 +1080,7 @@
   {
     "id": "item99",
     "nameEn": "Cheese Pav Bajji",
-    "nameTa": "à®šà¯€à®¸à¯ à®ªà®¾à®µà¯ à®ªà®œà¯à®œà®¿",
+    "nameTa": "சீஸ் பாவ் பஜ்ஜி",
     "category": "Chats",
     "costPrice": 38,
     "sellingPrice": 70,
@@ -1091,7 +1091,7 @@
   {
     "id": "item100",
     "nameEn": "Paneer Pav Bajji",
-    "nameTa": "à®ªà®©à¯€à®°à¯ à®ªà®¾à®µà¯ à®ªà®œà¯à®œà®¿",
+    "nameTa": "பனீர் பாவ் பஜ்ஜி",
     "category": "Chats",
     "costPrice": 44,
     "sellingPrice": 80,
@@ -1102,7 +1102,7 @@
   {
     "id": "item101",
     "nameEn": "Kalan Pav Bajji",
-    "nameTa": "à®•à®²à®¾à®©à¯ à®ªà®¾à®µà¯ à®ªà®œà¯à®œà®¿",
+    "nameTa": "கலான் பாவ் பஜ்ஜி",
     "category": "Chats",
     "costPrice": 44,
     "sellingPrice": 80,
@@ -1113,7 +1113,7 @@
   {
     "id": "item102",
     "nameEn": "Bread Chenna Masala",
-    "nameTa": "à®ªà¯à®°à¯†à®Ÿà¯ à®šà¯†à®©à¯à®©à®¾ à®®à®šà®¾à®²à®¾",
+    "nameTa": "ப்ரெட் சென்னா மசாலா",
     "category": "Chats",
     "costPrice": 27,
     "sellingPrice": 50,
@@ -1124,7 +1124,7 @@
   {
     "id": "item103",
     "nameEn": "Plain Bread Omelette",
-    "nameTa": "à®ªà¯à®³à¯ˆà®©à¯ à®ªà¯à®°à¯†à®Ÿà¯ à®†à®®à¯à®²à¯†à®Ÿà¯",
+    "nameTa": "ப்ளைன் ப்ரெட் ஆம்லெட்",
     "category": "Bread Omelette",
     "costPrice": 27,
     "sellingPrice": 50,
@@ -1135,7 +1135,7 @@
   {
     "id": "item104",
     "nameEn": "Special Bread Omelette",
-    "nameTa": "à®¸à¯à®ªà¯†à®·à®²à¯ à®ªà¯à®°à¯†à®Ÿà¯ à®†à®®à¯à®²à¯†à®Ÿà¯",
+    "nameTa": "ஸ்பெஷல் ப்ரெட் ஆம்லெட்",
     "category": "Bread Omelette",
     "costPrice": 33,
     "sellingPrice": 60,
@@ -1146,7 +1146,7 @@
   {
     "id": "item105",
     "nameEn": "Paneer Bread Omelette",
-    "nameTa": "à®ªà®©à¯€à®°à¯ à®ªà¯à®°à¯†à®Ÿà¯ à®†à®®à¯à®²à¯†à®Ÿà¯",
+    "nameTa": "பனீர் ப்ரெட் ஆம்லெட்",
     "category": "Bread Omelette",
     "costPrice": 38,
     "sellingPrice": 70,
@@ -1157,7 +1157,7 @@
   {
     "id": "item106",
     "nameEn": "Chicken Bread Omelette",
-    "nameTa": "à®šà®¿à®•à¯à®•à®©à¯ à®ªà¯à®°à¯†à®Ÿà¯ à®†à®®à¯à®²à¯†à®Ÿà¯",
+    "nameTa": "சிக்கன் ப்ரெட் ஆம்லெட்",
     "category": "Bread Omelette",
     "costPrice": 38,
     "sellingPrice": 70,
@@ -1168,7 +1168,7 @@
   {
     "id": "item107",
     "nameEn": "Cheese Bread Omelette",
-    "nameTa": "à®šà¯€à®¸à¯ à®ªà¯à®°à¯†à®Ÿà¯ à®†à®®à¯à®²à¯†à®Ÿà¯",
+    "nameTa": "சீஸ் ப்ரெட் ஆம்லெட்",
     "category": "Bread Omelette",
     "costPrice": 33,
     "sellingPrice": 60,
@@ -1179,7 +1179,7 @@
   {
     "id": "item108",
     "nameEn": "Chicken & Cheese Bread Omelette",
-    "nameTa": "à®šà®¿à®•à¯à®•à®©à¯ & à®šà¯€à®¸à¯ à®ªà¯à®°à¯†à®Ÿà¯ à®†à®®à¯à®²à¯†à®Ÿà¯",
+    "nameTa": "சிக்கன் & சீஸ் ப்ரெட் ஆம்லெட்",
     "category": "Bread Omelette",
     "costPrice": 44,
     "sellingPrice": 80,
@@ -1190,7 +1190,7 @@
   {
     "id": "item109",
     "nameEn": "Tandoori Bread Omelette",
-    "nameTa": "à®¤à®¨à¯à®¤à¯‚à®°à®¿ à®ªà¯à®°à¯†à®Ÿà¯ à®†à®®à¯à®²à¯†à®Ÿà¯",
+    "nameTa": "தந்தூரி ப்ரெட் ஆம்லெட்",
     "category": "Bread Omelette",
     "costPrice": 33,
     "sellingPrice": 60,
@@ -1201,7 +1201,7 @@
   {
     "id": "item110",
     "nameEn": "Mix Veg Bread Omelette",
-    "nameTa": "à®®à®¿à®•à¯à®¸à¯ à®µà¯†à®œà¯ à®ªà¯à®°à¯†à®Ÿà¯ à®†à®®à¯à®²à¯†à®Ÿà¯",
+    "nameTa": "மிக்ஸ் வெஜ் ப்ரெட் ஆம்லெட்",
     "category": "Bread Omelette",
     "costPrice": 33,
     "sellingPrice": 60,
@@ -1212,7 +1212,7 @@
   {
     "id": "item111",
     "nameEn": "Butter Bun",
-    "nameTa": "à®ªà®Ÿà¯à®Ÿà®°à¯ à®ªà®©à¯",
+    "nameTa": "பட்டர் பன்",
     "category": "Buns",
     "costPrice": 16,
     "sellingPrice": 30,
@@ -1223,7 +1223,7 @@
   {
     "id": "item112",
     "nameEn": "Bun Butter Jam",
-    "nameTa": "à®ªà®©à¯ à®ªà®Ÿà¯à®Ÿà®°à¯ à®œà®¾à®®à¯",
+    "nameTa": "பன் பட்டர் ஜாம்",
     "category": "Buns",
     "costPrice": 22,
     "sellingPrice": 40,
@@ -1234,7 +1234,7 @@
   {
     "id": "item113",
     "nameEn": "Chocolate Bun",
-    "nameTa": "à®šà®¾à®•à¯à®²à¯‡à®Ÿà¯ à®ªà®©à¯",
+    "nameTa": "சாக்லேட் பன்",
     "category": "Buns",
     "costPrice": 27,
     "sellingPrice": 50,
@@ -1245,7 +1245,7 @@
   {
     "id": "item114",
     "nameEn": "White Chocolate Bun",
-    "nameTa": "à®µà¯ˆà®Ÿà¯ à®šà®¾à®•à¯à®²à¯‡à®Ÿà¯ à®ªà®©à¯",
+    "nameTa": "வைட் சாக்லேட் பன்",
     "category": "Buns",
     "costPrice": 27,
     "sellingPrice": 50,
@@ -1256,7 +1256,7 @@
   {
     "id": "item115",
     "nameEn": "Palkova Bun",
-    "nameTa": "à®ªà®¾à®²à¯à®•à¯‹à®µà®¾ à®ªà®©à¯",
+    "nameTa": "பால்கோவா பன்",
     "category": "Buns",
     "costPrice": 22,
     "sellingPrice": 40,
@@ -1267,7 +1267,7 @@
   {
     "id": "item116",
     "nameEn": "Regular Fries",
-    "nameTa": "à®°à¯†à®•à¯à®²à®°à¯ à®ƒà®ªà¯à®°à¯ˆà®¸à¯",
+    "nameTa": "ரெகுலர் ஃப்ரைஸ்",
     "category": "French Fries",
     "costPrice": 38,
     "sellingPrice": 70,
@@ -1278,7 +1278,7 @@
   {
     "id": "item117",
     "nameEn": "Masala French Fries",
-    "nameTa": "à®®à®šà®¾à®²à®¾ à®ƒà®ªà¯à®°à¯†à®žà¯à®šà¯ à®ƒà®ªà¯à®°à¯ˆà®¸à¯",
+    "nameTa": "மசாலா ஃப்ரெஞ்ச் ஃப்ரைஸ்",
     "category": "French Fries",
     "costPrice": 44,
     "sellingPrice": 80,
@@ -1289,7 +1289,7 @@
   {
     "id": "item118",
     "nameEn": "Tandoori French Fries",
-    "nameTa": "à®¤à®¨à¯à®¤à¯‚à®°à®¿ à®ƒà®ªà¯à®°à¯†à®žà¯à®šà¯ à®ƒà®ªà¯à®°à¯ˆà®¸à¯",
+    "nameTa": "தந்தூரி ஃப்ரெஞ்ச் ஃப்ரைஸ்",
     "category": "French Fries",
     "costPrice": 44,
     "sellingPrice": 80,
@@ -1300,7 +1300,7 @@
   {
     "id": "item119",
     "nameEn": "Cheese French Fries",
-    "nameTa": "à®šà¯€à®¸à¯ à®ƒà®ªà¯à®°à¯†à®žà¯à®šà¯ à®ƒà®ªà¯à®°à¯ˆà®¸à¯",
+    "nameTa": "சீஸ் ஃப்ரெஞ்ச் ஃப்ரைஸ்",
     "category": "French Fries",
     "costPrice": 44,
     "sellingPrice": 80,
@@ -1311,7 +1311,7 @@
   {
     "id": "item120",
     "nameEn": "Blue Berry Mojito",
-    "nameTa": "à®ªà¯à®³à¯‚ à®ªà¯†à®°à¯à®°à®¿ à®®à¯Šà®œà®¿à®Ÿà¯à®Ÿà¯‹",
+    "nameTa": "புளூ பெர்ரி மொஜிட்டோ",
     "category": "Mojito",
     "costPrice": 44,
     "sellingPrice": 80,
@@ -1322,7 +1322,7 @@
   {
     "id": "item121",
     "nameEn": "Green Apple Mojito",
-    "nameTa": "à®•à¯à®°à¯€à®©à¯ à®†à®ªà¯à®ªà®¿à®³à¯ à®®à¯Šà®œà®¿à®Ÿà¯à®Ÿà¯‹",
+    "nameTa": "க்ரீன் ஆப்பிள் மொஜிட்டோ",
     "category": "Mojito",
     "costPrice": 38,
     "sellingPrice": 70,
@@ -1333,7 +1333,7 @@
   {
     "id": "item122",
     "nameEn": "Chicken Nuggets",
-    "nameTa": "à®šà®¿à®•à¯à®•à®©à¯ à®¨à®•à¯†à®Ÿà¯à®¸à¯",
+    "nameTa": "சிக்கன் நகெட்ஸ்",
     "category": "Fried Items",
     "costPrice": 44,
     "sellingPrice": 80,
@@ -1344,7 +1344,7 @@
   {
     "id": "item123",
     "nameEn": "Chicken Popcorn",
-    "nameTa": "à®šà®¿à®•à¯à®•à®©à¯ à®ªà®¾à®ªà¯à®•à®¾à®°à¯à®©à¯",
+    "nameTa": "சிக்கன் பாப்கார்ன்",
     "category": "Fried Items",
     "costPrice": 49,
     "sellingPrice": 90,
@@ -1355,7 +1355,7 @@
   {
     "id": "item124",
     "nameEn": "Chicken Lollipop",
-    "nameTa": "à®šà®¿à®•à¯à®•à®©à¯ à®²à®¾à®²à®¿à®ªà®¾à®ªà¯",
+    "nameTa": "சிக்கன் லாலிபாப்",
     "category": "Fried Items",
     "costPrice": 55,
     "sellingPrice": 100,
@@ -1366,7 +1366,7 @@
   {
     "id": "item125",
     "nameEn": "Chicken Spring Roll",
-    "nameTa": "à®šà®¿à®•à¯à®•à®©à¯ à®¸à¯à®ªà®¿à®°à®¿à®™à¯ à®°à¯‹à®²à¯",
+    "nameTa": "சிக்கன் ஸ்பிரிங் ரோல்",
     "category": "Fried Items",
     "costPrice": 55,
     "sellingPrice": 100,
@@ -1377,7 +1377,7 @@
   {
     "id": "item126",
     "nameEn": "Chicken Momos",
-    "nameTa": "à®šà®¿à®•à¯à®•à®©à¯ à®®à¯‹à®®à¯‹à®¸à¯",
+    "nameTa": "சிக்கன் மோமோஸ்",
     "category": "Fried Items",
     "costPrice": 55,
     "sellingPrice": 100,
@@ -1388,7 +1388,7 @@
   {
     "id": "item127",
     "nameEn": "Veg Nuggets",
-    "nameTa": "à®µà¯†à®œà¯ à®¨à®•à¯†à®Ÿà¯à®¸à¯",
+    "nameTa": "வெஜ் நகெட்ஸ்",
     "category": "Fried Items",
     "costPrice": 44,
     "sellingPrice": 80,
@@ -1399,7 +1399,7 @@
   {
     "id": "item128",
     "nameEn": "Veg Lollipop",
-    "nameTa": "à®µà¯†à®œà¯ à®²à®¾à®²à®¿à®ªà®¾à®ªà¯",
+    "nameTa": "வெஜ் லாலிபாப்",
     "category": "Fried Items",
     "costPrice": 55,
     "sellingPrice": 100,
@@ -1410,7 +1410,7 @@
   {
     "id": "item129",
     "nameEn": "Veg Momos",
-    "nameTa": "à®µà¯†à®œà¯ à®®à¯‹à®®à¯‹à®¸à¯",
+    "nameTa": "வெஜ் மோமோஸ்",
     "category": "Fried Items",
     "costPrice": 44,
     "sellingPrice": 80,
@@ -1421,7 +1421,7 @@
   {
     "id": "item130",
     "nameEn": "Paneer Momos",
-    "nameTa": "à®ªà®©à¯€à®°à¯ à®®à¯‹à®®à¯‹à®¸à¯",
+    "nameTa": "பனீர் மோமோஸ்",
     "category": "Fried Items",
     "costPrice": 55,
     "sellingPrice": 100,
@@ -1432,7 +1432,7 @@
   {
     "id": "item131",
     "nameEn": "Paneer Spring Roll",
-    "nameTa": "à®ªà®©à¯€à®°à¯ à®¸à¯à®ªà®¿à®°à®¿à®™à¯ à®°à¯‹à®²à¯",
+    "nameTa": "பனீர் ஸ்பிரிங் ரோல்",
     "category": "Fried Items",
     "costPrice": 55,
     "sellingPrice": 100,
@@ -1443,7 +1443,7 @@
   {
     "id": "item132",
     "nameEn": "Smileys",
-    "nameTa": "à®¸à¯à®®à¯ˆà®²à®¿à®¸à¯",
+    "nameTa": "ஸ்மைலிஸ்",
     "category": "Fried Items",
     "costPrice": 38,
     "sellingPrice": 70,
@@ -1454,7 +1454,7 @@
   {
     "id": "item133",
     "nameEn": "Veg Spring Roll",
-    "nameTa": "à®µà¯†à®œà¯ à®¸à¯à®ªà®¿à®°à®¿à®™à¯ à®°à¯‹à®²à¯",
+    "nameTa": "வெஜ் ஸ்பிரிங் ரோல்",
     "category": "Fried Items",
     "costPrice": 44,
     "sellingPrice": 80,
@@ -1465,7 +1465,7 @@
   {
     "id": "item134",
     "nameEn": "Plain Tea",
-    "nameTa": "à®šà®¾à®¤à®¾ à®Ÿà¯€",
+    "nameTa": "சாதா டீ",
     "category": "Milk",
     "costPrice": 8,
     "sellingPrice": 15,
@@ -1476,7 +1476,7 @@
   {
     "id": "item135",
     "nameEn": "Medu Vadai",
-    "nameTa": "à®®à¯†à®¤à¯ à®µà®Ÿà¯ˆ",
+    "nameTa": "மெது வடை",
     "category": "Chats",
     "costPrice": 5,
     "sellingPrice": 8,
@@ -1487,7 +1487,7 @@
   {
     "id": "item136",
     "nameEn": "onion Samosa",
-    "nameTa": "à®šà¯€à®¸à¯ à®šà®®à¯‹à®šà®¾",
+    "nameTa": "சீஸ் சமோசா",
     "category": "Chats",
     "costPrice": 7,
     "sellingPrice": 10,
@@ -1496,4 +1496,3 @@
     "priority": 1
   }
 ]
-
